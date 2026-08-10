@@ -22,12 +22,4 @@ A modern and visually appealing stopwatch built using HTML, CSS, and JavaScript.
 
 ---
 
-## 🎨 Gradient Design
 
-The UI uses modern gradient colors to elevate the look and feel:
-
-```css
-/* Example gradient (in styles.css) */
-body {
-    background: linear-gradient(135deg, #FF7E5F, #FEB47B);
-}
